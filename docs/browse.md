@@ -29,12 +29,13 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>Bitcoin (5)</summary>
+<summary>Bitcoin (6)</summary>
 
 - [Maya Protocol (MAYAChain) ZEC pool](directory.md#maya-protocol-zec) — THORChain-fork cross-chain AMM with a native ZEC.ZEC pool that swaps ZEC against assets such as BTC, ETH and stablecoins without wrapped tokens.
 - [NEAR Intents (ZEC routes)](directory.md#near-intents-zec) — Intent-based cross-chain swap network whose 1Click API quotes swaps into and out of native ZEC, settled by market makers through a verifier contract on NEAR.
 - [SwapKit (ZEC routes)](directory.md#swapkit-zec) — Swap aggregation API and SDK used by wallets, which routes ZEC swaps through MAYAChain and NEAR Intents.
 - [THORChain ZEC pool](directory.md#thorchain-zec) — Cross-chain AMM network that added a Zcash chain client in THORNode and reportedly activated a ZEC liquidity pool on 2026-10-02 ahead of native ZEC swaps.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 - [Zodl (formerly Zashi) Swaps and CrossPay](directory.md#zodl-swaps-crosspay) — Self-custodial Zcash mobile wallet (renamed from Zashi to Zodl in 3.0.0, Feb 2026) with built-in swaps to and from ZEC and CrossPay payments from shielded ZEC to other chains, both powered by NEAR Intents.
 
 </details>
@@ -75,7 +76,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>Ethereum (8)</summary>
+<summary>Ethereum (9)</summary>
 
 - [Lighter ZEC perpetual](directory.md#lighter-zec-perp) — ZEC perpetual market on Lighter, a ZK-rollup order-book perp exchange.
 - [Maya Protocol (MAYAChain) ZEC pool](directory.md#maya-protocol-zec) — THORChain-fork cross-chain AMM with a native ZEC.ZEC pool that swaps ZEC against assets such as BTC, ETH and stablecoins without wrapped tokens.
@@ -84,6 +85,7 @@ Expand a group to browse its entries.
 - [SwapKit (ZEC routes)](directory.md#swapkit-zec) — Swap aggregation API and SDK used by wallets, which routes ZEC swaps through MAYAChain and NEAR Intents.
 - [THORChain ZEC pool](directory.md#thorchain-zec) — Cross-chain AMM network that added a Zcash chain client in THORNode and reportedly activated a ZEC liquidity pool on 2026-10-02 ahead of native ZEC swaps.
 - [Wrapped ZEC (WZEC, Ethereum)](directory.md#wzec-ethereum) — Custodial ERC-20 representation of ZEC launched in October 2020 by Tokensoft's 'Wrapped' with Anchorage custody; the contract 0x4A64…6E10 still reports name 'Wrapped ZEC'.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 - [Zodl (formerly Zashi) Swaps and CrossPay](directory.md#zodl-swaps-crosspay) — Self-custodial Zcash mobile wallet (renamed from Zashi to Zodl in 3.0.0, Feb 2026) with built-in swaps to and from ZEC and CrossPay payments from shielded ZEC to other chains, both powered by NEAR Intents.
 
 </details>
@@ -105,24 +107,27 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>NEAR (5)</summary>
+<summary>NEAR (7)</summary>
 
 - [NEAR Intents (ZEC routes)](directory.md#near-intents-zec) — Intent-based cross-chain swap network whose 1Click API quotes swaps into and out of native ZEC, settled by market makers through a verifier contract on NEAR.
 - [Omni Bridge ZEC on Solana](directory.md#omni-bridge-zec-solana) — SPL token named Zcash (ZEC), mint A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS, whose mint authority is the NEAR Omni Bridge Solana program's authority PDA; it is the ZEC listed by NEAR Intents on Solana and used by Kamino's ZCASH market.
 - [SwapKit (ZEC routes)](directory.md#swapkit-zec) — Swap aggregation API and SDK used by wallets, which routes ZEC swaps through MAYAChain and NEAR Intents.
 - [ZEC on NEAR Intents (zec.omft.near, POA Bridge)](directory.md#zec-on-near-poa) — Bridged ZEC token (nep141:zec.omft.near) issued by the NEAR Intents Proof-of-Authority bridge, also listed by the 1Click API as ZEC on Starknet and Aptos.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
+- [ZecPocket](directory.md#zecpocket) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.
 - [Zodl (formerly Zashi) Swaps and CrossPay](directory.md#zodl-swaps-crosspay) — Self-custodial Zcash mobile wallet (renamed from Zashi to Zodl in 3.0.0, Feb 2026) with built-in swaps to and from ZEC and CrossPay payments from shielded ZEC to other chains, both powered by NEAR Intents.
 
 </details>
 
 <details>
-<summary>Solana (7)</summary>
+<summary>Solana (8)</summary>
 
 - [Kamino ZCASH Market](directory.md#kamino-zcash-market) — Curated isolated lending market on Kamino (Solana) with ZEC as collateral and USDC as the borrowable asset, reported as launched in September 2026 and curated by Allez Labs.
 - [NEAR Intents (ZEC routes)](directory.md#near-intents-zec) — Intent-based cross-chain swap network whose 1Click API quotes swaps into and out of native ZEC, settled by market makers through a verifier contract on NEAR.
 - [Omni Bridge ZEC on Solana](directory.md#omni-bridge-zec-solana) — SPL token named Zcash (ZEC), mint A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS, whose mint authority is the NEAR Omni Bridge Solana program's authority PDA; it is the ZEC listed by NEAR Intents on Solana and used by Kamino's ZCASH market.
 - [Raydium ZEC and zenZEC pools](directory.md#raydium-zec-pools) — Permissionless Solana AMM hosting concentrated-liquidity pools for both the Omni-bridged ZEC SPL token and Zenrock's zenZEC.
 - [SwapKit (ZEC routes)](directory.md#swapkit-zec) — Swap aggregation API and SDK used by wallets, which routes ZEC swaps through MAYAChain and NEAR Intents.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 - [zenZEC (Zenrock)](directory.md#zenzec) — Zenrock's Decentralized Custody Token for Zcash, minted on Solana (mint JDt9rRGaieF6aN1cJkXFeUmsy7ZE4yY3CZb8tVMXVroS) against ZEC locked in Zenrock's decentralized MPC custody network.
 - [Zodl (formerly Zashi) Swaps and CrossPay](directory.md#zodl-swaps-crosspay) — Self-custodial Zcash mobile wallet (renamed from Zashi to Zodl in 3.0.0, Feb 2026) with built-in swaps to and from ZEC and CrossPay payments from shielded ZEC to other chains, both powered by NEAR Intents.
 
@@ -146,7 +151,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>Zcash (75)</summary>
+<summary>Zcash (77)</summary>
 
 - [Bitfrost Native ZEC (BZEC) on Hyperliquid](directory.md#bitfrost-bzec) — Hyperliquid spot token named 'Bitfrost Native ZEC' (BZEC), with a HyperEVM contract, that third-party guides describe as ZEC bridged by Bitfrost's HYPE-staked validator set.
 - [Brave Wallet](directory.md#brave-wallet) — The browser-integrated wallet in Brave, which added shielded Zcash transactions on desktop in v1.77 (April 2025).
@@ -209,9 +214,11 @@ Expand a group to browse its entries.
 - [zcashd](directory.md#zcashd) — The original C++ Zcash full node and embedded wallet, which reached end of life with a hard halt at block 3,417,100 on 18 July 2026.
 - [Zebra](directory.md#zebra) — The Zcash Foundation's Rust consensus node, now the reference full validator after zcashd's end of life.
 - [ZEC on NEAR Intents (zec.omft.near, POA Bridge)](directory.md#zec-on-near-poa) — Bridged ZEC token (nep141:zec.omft.near) issued by the NEAR Intents Proof-of-Authority bridge, also listed by the 1Click API as ZEC on Starknet and Aptos.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 - [ZecBlock (formerly CipherScan)](directory.md#zecblock-explorer) — A Zcash block explorer and privacy-analytics site with mainnet, testnet and Crosslink feature-net views.
 - [ZecHub](directory.md#zechub) — A community-run Zcash education wiki and hub with guides, newsletters and ecosystem directories.
 - [ZecHub payment processor list](directory.md#zechub-payment-processors) — Community wiki page comparing ZEC payment processors by shielded support.
+- [ZecPocket](directory.md#zecpocket) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.
 - [zenZEC (Zenrock)](directory.md#zenzec) — Zenrock's Decentralized Custody Token for Zcash, minted on Solana (mint JDt9rRGaieF6aN1cJkXFeUmsy7ZE4yY3CZb8tVMXVroS) against ZEC locked in Zenrock's decentralized MPC custody network.
 - [ZF FROST](directory.md#frost-zcash) — The Zcash Foundation's Rust reference implementation of FROST threshold Schnorr signatures, used for shielded multisig.
 - [ZGo](directory.md#zgo) — Zcash point-of-sale payments app.
@@ -249,7 +256,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>direct-source (66)</summary>
+<summary>direct-source (68)</summary>
 
 - [Aster ZECUSDT perpetual](directory.md#aster-zec-perp) — ZECUSDT perpetual futures market on the Aster perp DEX.
 - [Brave Wallet](directory.md#brave-wallet) — The browser-integrated wallet in Brave, which added shielded Zcash transactions on desktop in v1.77 (April 2025).
@@ -308,8 +315,10 @@ Expand a group to browse its entries.
 - [Zcash Shielded Assets (ZSA / OrchardZSA)](directory.md#zcash-shielded-assets) — A proposed extension of the Orchard protocol, led by QEDIT, that would let assets other than ZEC be issued, transferred and burned inside a shielded pool.
 - [zcashd](directory.md#zcashd) — The original C++ Zcash full node and embedded wallet, which reached end of life with a hard halt at block 3,417,100 on 18 July 2026.
 - [ZEC on NEAR Intents (zec.omft.near, POA Bridge)](directory.md#zec-on-near-poa) — Bridged ZEC token (nep141:zec.omft.near) issued by the NEAR Intents Proof-of-Authority bridge, also listed by the 1Click API as ZEC on Starknet and Aptos.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 - [ZecBlock (formerly CipherScan)](directory.md#zecblock-explorer) — A Zcash block explorer and privacy-analytics site with mainnet, testnet and Crosslink feature-net views.
 - [ZecHub](directory.md#zechub) — A community-run Zcash education wiki and hub with guides, newsletters and ecosystem directories.
+- [ZecPocket](directory.md#zecpocket) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.
 - [zenZEC (Zenrock)](directory.md#zenzec) — Zenrock's Decentralized Custody Token for Zcash, minted on Solana (mint JDt9rRGaieF6aN1cJkXFeUmsy7ZE4yY3CZb8tVMXVroS) against ZEC locked in Zenrock's decentralized MPC custody network.
 - [ZF FROST](directory.md#frost-zcash) — The Zcash Foundation's Rust reference implementation of FROST threshold Schnorr signatures, used for shielded multisig.
 - [Zingo](directory.md#zingo-wallet) — An iOS and Android shielded Zcash wallet from Zingo Labs, built on zingolib with its pepper-sync engine.
@@ -423,7 +432,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>unverified (36)</summary>
+<summary>unverified (38)</summary>
 
 - [Aster ZECUSDT perpetual](directory.md#aster-zec-perp) — ZECUSDT perpetual futures market on the Aster perp DEX.
 - [Bitfrost Native ZEC (BZEC) on Hyperliquid](directory.md#bitfrost-bzec) — Hyperliquid spot token named 'Bitfrost Native ZEC' (BZEC), with a HyperEVM contract, that third-party guides describe as ZEC bridged by Bitfrost's HYPE-staked validator set.
@@ -457,6 +466,8 @@ Expand a group to browse its entries.
 - [Winklevoss Zcash ETF (proposed, WINK)](directory.md#winklevoss-zcash-etf) — Proposed spot ZEC exchange-traded product sponsored by Winklevoss Asset Services, filed on Form S-1 for a Nasdaq listing.
 - [Wrapped ZEC (WZEC, Ethereum)](directory.md#wzec-ethereum) — Custodial ERC-20 representation of ZEC launched in October 2020 by Tokensoft's 'Wrapped' with Anchorage custody; the contract 0x4A64…6E10 still reports name 'Wrapped ZEC'.
 - [Zcash Block Explorer (zcashexplorer.app)](directory.md#zcash-block-explorer-nighthawk) — An open-source Zcash block explorer credited to Nighthawk Apps, with transaction-type tags and viewing-key tools.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
+- [ZecPocket](directory.md#zecpocket) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.
 - [zenZEC (Zenrock)](directory.md#zenzec) — Zenrock's Decentralized Custody Token for Zcash, minted on Solana (mint JDt9rRGaieF6aN1cJkXFeUmsy7ZE4yY3CZb8tVMXVroS) against ZEC locked in Zenrock's decentralized MPC custody network.
 - [ZGo](directory.md#zgo) — Zcash point-of-sale payments app.
 - [Zingo](directory.md#zingo-wallet) — An iOS and Android shielded Zcash wallet from Zingo Labs, built on zingolib with its pepper-sync engine.
@@ -592,7 +603,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>service (6)</summary>
+<summary>service (7)</summary>
 
 - [CipherPay](directory.md#cipherpay) — Non-custodial ZEC payment service with hosted checkout, payment links, POS app, API, and Shopify/WooCommerce integrations.
 - [Cobo (ZEC custody)](directory.md#cobo-zec-custody) — Institutional custody and wallet-infrastructure provider that announced support for the NU6.3 Ironwood upgrade.
@@ -600,6 +611,7 @@ Expand a group to browse its entries.
 - [Gemini Credit Card: Zcash Edition](directory.md#gemini-credit-card-zcash-edition) — Limited-edition Gemini credit card, issued by WebBank, that pays card rewards in ZEC by default.
 - [NOWPayments (ZEC)](directory.md#nowpayments-zec) — Multi-coin crypto payment gateway that lists ZEC among accepted coins.
 - [Plisio (ZEC)](directory.md#plisio-zec) — Crypto payment gateway that lists Zcash among accepted currencies.
+- [ZEC Route](directory.md#zec-route) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.
 
 </details>
 
@@ -616,7 +628,7 @@ Expand a group to browse its entries.
 </details>
 
 <details>
-<summary>wallet (13)</summary>
+<summary>wallet (14)</summary>
 
 - [Brave Wallet](directory.md#brave-wallet) — The browser-integrated wallet in Brave, which added shielded Zcash transactions on desktop in v1.77 (April 2025).
 - [Cake Wallet](directory.md#cake-wallet) — A multi-coin, privacy-oriented self-custody wallet with Zcash support that defaults to Ironwood shielded addresses.
@@ -627,6 +639,7 @@ Expand a group to browse its entries.
 - [Trezor (Zcash support)](directory.md#trezor-zcash) — Hardware wallet family that supports transparent ZEC through Trezor Suite.
 - [Unstoppable Wallet](directory.md#unstoppable-wallet) — A multi-coin, non-custodial mobile wallet that supports Zcash alongside Bitcoin and Ethereum.
 - [Ywallet](directory.md#ywallet) — A Zcash and Ycash light wallet by hhanh00 that no longer supports Zcash after the Ironwood upgrade.
+- [ZecPocket](directory.md#zecpocket) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.
 - [Zingo](directory.md#zingo-wallet) — An iOS and Android shielded Zcash wallet from Zingo Labs, built on zingolib with its pepper-sync engine.
 - [Zkool](directory.md#zkool) — A multi-account Zcash wallet by the Ywallet developer (hhanh00), positioned as Ywallet's successor, with FROST shielded multisig.
 - [Zodl (formerly Zashi)](directory.md#zodl-wallet) — A mobile Zcash wallet, formerly ECC's Zashi, now developed by ZODL and focused on shielded ZEC, with built-in swaps and Keystone signing.
