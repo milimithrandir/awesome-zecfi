@@ -32,17 +32,17 @@ These short descriptions deliberately omit APY, TVL and price figures, which go 
 
 <!-- DIRECTORY:START -->
 
-**81 entries · 11 categories · reviewed 2026-10-15**
+**83 entries · 11 categories · reviewed 2026-12-11**
 
 ## Contents
 
 - [Zcash protocol, shielded pools and upgrades](#zcash-protocol) (12)
 - [ZEC representations and bridges](#zec-assets) (6)
-- [Cross-chain swaps and routing](#swaps) (5)
+- [Cross-chain swaps and routing](#swaps) (6)
 - [Trading and derivatives](#trading) (5)
 - [Lending, staking and yield](#lending-yield) (1)
 - [Payments and merchant tools](#payments) (9)
-- [Wallets and access](#wallets) (10)
+- [Wallets and access](#wallets) (11)
 - [Nodes, SDKs and developer tools](#builders) (9)
 - [Organizations, research and data](#research) (9)
 - [Centralized and institutional access](#centralized) (9)
@@ -81,6 +81,7 @@ These short descriptions deliberately omit APY, TVL and price figures, which go 
 - [NEAR Intents (ZEC routes)](https://near-intents.org) — Intent-based cross-chain swap network whose 1Click API quotes swaps into and out of native ZEC, settled by market makers through a verifier contract on NEAR. `mainnet-announced` · [Details & sources](docs/directory.md#near-intents-zec).
 - [SwapKit (ZEC routes)](https://swapkit.dev) — Swap aggregation API and SDK used by wallets, which routes ZEC swaps through MAYAChain and NEAR Intents. `mainnet-announced` · [Details & sources](docs/directory.md#swapkit-zec).
 - [THORChain ZEC pool](https://thorchain.org) — Cross-chain AMM network that added a Zcash chain client in THORNode and reportedly activated a ZEC liquidity pool on 2026-10-02 ahead of native ZEC swaps. `code-only` · [Details & sources](docs/directory.md#thorchain-zec).
+- [ZEC Route](https://zecroute.com) — A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry. · [Details & sources](docs/directory.md#zec-route).
 - [Zodl (formerly Zashi) Swaps and CrossPay](https://zodl.com) — Self-custodial Zcash mobile wallet (renamed from Zashi to Zodl in 3.0.0, Feb 2026) with built-in swaps to and from ZEC and CrossPay payments from shielded ZEC to other chains, both powered by NEAR Intents. `mainnet-announced` · [Details & sources](docs/directory.md#zodl-swaps-crosspay).
 
 <a id="trading"></a>
@@ -120,6 +121,7 @@ These short descriptions deliberately omit APY, TVL and price figures, which go 
 - [Ledger (Zcash support)](https://www.ledger.com/blog-native-shielded-zcash-support) — Hardware signer that added native shielded ZEC (Ironwood) management in Ledger Wallet Desktop in September 2026, alongside transparent ZEC. · [Details & sources](docs/directory.md#ledger-zcash).
 - [Trezor (Zcash support)](https://trezor.io/coins/wallet/zcash) — Hardware wallet family that supports transparent ZEC through Trezor Suite. · [Details & sources](docs/directory.md#trezor-zcash).
 - [Unstoppable Wallet](https://unstoppable.money/) — A multi-coin, non-custodial mobile wallet that supports Zcash alongside Bitcoin and Ethereum. · [Details & sources](docs/directory.md#unstoppable-wallet).
+- [ZecPocket](https://zecpocket.com) — A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry. · [Details & sources](docs/directory.md#zecpocket).
 - [Zingo](https://zingolabs.org/zingo) — An iOS and Android shielded Zcash wallet from Zingo Labs, built on zingolib with its pepper-sync engine. · [Details & sources](docs/directory.md#zingo-wallet).
 - [Zkool](https://github.com/hhanh00/zkool2) — A multi-account Zcash wallet by the Ywallet developer (hhanh00), positioned as Ywallet's successor, with FROST shielded multisig. `code-only` · [Details & sources](docs/directory.md#zkool).
 - [Zodl (formerly Zashi)](https://zodl.com/) — A mobile Zcash wallet, formerly ECC's Zashi, now developed by ZODL and focused on shielded ZEC, with built-in swaps and Keystone signing. `changed` · [Details & sources](docs/directory.md#zodl-wallet).

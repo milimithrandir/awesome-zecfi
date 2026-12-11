@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "title": "Awesome ZecFi",
-  "as_of": "2026-10-15",
+  "as_of": "2026-12-11",
   "scope": "A broad, curated and source-reviewed directory of Zcash finance; not an exhaustive census or investment recommendation.",
   "categories": [
     {
@@ -858,6 +858,44 @@
       "evidence": "direct-source",
       "lifecycle": "unverified",
       "review_note": "Transparent only: balances and transfers are public on-chain."
+    },
+    {
+      "id": "zecpocket",
+      "name": "ZecPocket",
+      "category": "wallets",
+      "website": "https://zecpocket.com",
+      "networks": [
+        "Zcash",
+        "NEAR"
+      ],
+      "kind": "wallet",
+      "description": "A self-custody browser Zcash wallet with a transparent address, a tex1 (ZIP 320) payment helper for exchanges such as Binance, a free address checker, and in-app swaps into ZEC at a flat 0.70% fee shown in the quote. Same operator as ZEC Route and as the submitter of this entry.",
+      "zcash_mechanism": "Transparent-only: the wallet derives a t1 address from a 12-word phrase generated and encrypted on the user's device, and its spends are transparent. Swaps into ZEC go through NEAR Intents 1Click, which pays ZEC to transparent addresses. The site describes no shielded (Sapling, Orchard) or unified-address receiving.",
+      "review_focus": "Is the browser wallet code open for inspection, and what is the exact encryption and signing flow? How does the tex1 payment helper construct transparent-only spends? What metadata do the swap and address-checker endpoints see? Is the 0.70% swap fee the amount actually deducted?",
+      "evidence": "direct-source",
+      "lifecycle": "unverified",
+      "review_note": "Operator-run web wallet; the site states keys never leave the device, and no code license or independent audit was reviewed here, so the self-custody claim rests on the operator's own description. Swaps rely on NEAR Intents 1Click. No completed swaps on the operator's own ledger at the check date. Added by the operator; no referral links.",
+      "sources": [
+        {
+          "url": "https://zecpocket.com/",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZecPocket home (self-custody wallet, transparent t1 address, NEAR Intents swaps pay ZEC to transparent addresses)"
+        },
+        {
+          "url": "https://zecpocket.com/fees",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZecPocket fees (0.70% swap fee, no custody)"
+        },
+        {
+          "url": "https://zecpocket.com/non-custodial",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZecPocket non-custodial disclosure"
+        }
+      ],
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "zebra",
@@ -2030,6 +2068,53 @@
       "evidence": "direct-source",
       "lifecycle": "mainnet-announced",
       "review_note": "The wallet is self-custodial, but during a swap funds are in NEAR Intents and POA bridge custody. The Zcash side of the route uses a transparent deposit address, so the swap is linkable on the other chain even though the Zodl balance stays shielded."
+    },
+    {
+      "id": "zec-route",
+      "name": "ZEC Route",
+      "category": "swaps",
+      "website": "https://zecroute.com",
+      "networks": [
+        "Zcash",
+        "NEAR",
+        "Bitcoin",
+        "Ethereum",
+        "Solana"
+      ],
+      "kind": "service",
+      "description": "A non-custodial web front end, REST API and MCP server for NEAR Intents 1Click swaps into and out of native ZEC and other assets, with a flat 0.60% routing fee shown in the quote before any address is entered. The operator is also the submitter of this entry.",
+      "zcash_mechanism": "Quotes and swaps are executed by NEAR Intents 1Click: the user sends funds to a one-time deposit address created by 1Click and the output is paid to the user's own address. ZEC output goes to a transparent (t1/t3) address only, per the NEAR Intents Zcash limitation, so any shielding is a separate step in the user's own wallet.",
+      "review_focus": "Does the 0.60% fee quoted match the amount actually received on a completed swap? What do the receipt and /verify pages prove on-chain? How are sanctions screening and region blocks applied, and what is the refund path when 1Click cannot fill a swap? What does the MCP server allow an agent to do without user confirmation?",
+      "evidence": "direct-source",
+      "lifecycle": "unverified",
+      "review_note": "Independent operator-run front end that depends on NEAR Intents 1Click for deposit addresses and settlement, so the NEAR Intents trust surface applies. The operator's own ledger at /transparency showed 0 completed swaps and $0 volume on 2026-12-11, so there is no operating history to review yet. Transacting pages are blocked in some jurisdictions (see /restricted-jurisdictions). Added by the operator; no referral links.",
+      "sources": [
+        {
+          "url": "https://zecroute.com/how-it-works",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZEC Route: how it works (non-custodial flow, 0.60% fee, one-time 1Click deposit address)"
+        },
+        {
+          "url": "https://zecroute.com/docs",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZEC Route API and MCP documentation"
+        },
+        {
+          "url": "https://zecroute.com/.well-known/mcp/server-card.json",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZEC Route MCP server card (tools; ZEC addresses must be transparent t1/t3)"
+        },
+        {
+          "url": "https://zecroute.com/transparency",
+          "type": "primary",
+          "checked": "2026-12-11",
+          "title": "ZEC Route transparency ledger (0 completed swaps, $0 volume at check date)"
+        }
+      ],
+      "last_reviewed": "2026-12-11"
     },
     {
       "id": "kamino-zcash-market",
